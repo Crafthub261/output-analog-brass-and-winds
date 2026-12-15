@@ -75,3 +75,4 @@ The vibrato section includes an LFO sync option that follows host tempo, in addi
 Analog Brass And Winds is a product of Output, and all trademarks and sample content belong to their respective owners. Version numbers and release dates listed here reflect the Windows build.
 
 <!-- m:490f5c27e7 -->
+
