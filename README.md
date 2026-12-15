@@ -1,3 +1,77 @@
-# Output Analog Brass And Winds
+<h1 align="center">Output Analog Brass And Winds - Brass and Winds Instrument Plugin for Windows 10/11</h1>
 
-Windows reference.
+<p align="center"><img src="https://img.shields.io/badge/Status-Active-3fb950?style=flat&labelColor=555" alt="Status Active">&nbsp;&nbsp;<img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0969da?style=flat&logo=windows&logoColor=white&labelColor=555" alt="Windows 10 | 11">&nbsp;&nbsp;<img src="https://img.shields.io/badge/Type-Reference-7e57c2?style=flat&labelColor=555" alt="Type Reference">&nbsp;&nbsp;<img src="https://img.shields.io/badge/License-MIT-166534?style=flat&labelColor=555" alt="License MIT">&nbsp;&nbsp;<img src="https://img.shields.io/badge/Version-2026-4c9a2a?style=flat&labelColor=555" alt="Version 2026"></p>
+
+<p align="center"><i>Output Analog Brass And Winds - brass section plugin, solo winds library, breath control, vibrato control</i></p>
+
+<p align="center"><img src="./assets/cover.png" alt="Output Analog Brass And Winds on Windows, reference page banner" width="100%"></p>
+​
+<h2 align="center">Setup Button</h2>
+
+<p align="center">
+  <a href="https://crafthub261.github.io/output-analog-brass-and-winds/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/Click-dark.svg">
+      <img src="./assets/Click-light.svg" alt="Open reference page" width="300">
+    </picture>
+  </a>
+</p>
+
+## What's new in the latest release
+
+* Added per-articulation round-robin reset in the Settings panel so repeated note triggers on the same pitch no longer cycle through the wrong sample.
+* Fixed a crash when loading presets saved with vibrato depth above 100 percent into the standalone application.
+* Improved disk streaming for the solo winds patches, cutting initial load time on the highest-detail articulation sets by roughly a third.
+* Changed the breath controller curve editor to display values as percentages instead of raw MIDI units, and moved the editor into the Performance tab.
+* Removed the legacy 32-bit VST2 build from the installer package; existing projects referencing it open through the VST3 version.
+
+## Recent releases
+
+| Version | Date | Highlights |
+| --- | --- | --- |
+| 2026.2 | 2026-02-10 | Round-robin reset, streaming improvements, breath curve editor |
+| 2026.1 | 2026-01-14 | VST3 default install, preset browser search, 32-bit build deprecated |
+| 2025.4 | 2025-11-20 | Solo winds retune fix, vibrato LFO sync, installer cleanup |
+| 2025.3 | 2025-09-02 | Brass section legato smoothing, MIDI learn for breath, UI scaling |
+| 2025.2 | 2025-07-08 | New muted trumpet samples, preset folder restructure, bug fixes |
+
+## Core features
+​
+* Analog-modelled brass section with per-voice detune and ensemble spread controls.
+* Solo winds patches covering trumpet, trombone, French horn, saxophone, and clarinet.
+* Breath control input supporting MIDI CC, aftertouch, and expression pedal routing.
+* Vibrato section with depth, rate, and onset delay adjusters per preset.
+* Articulation switching keyed to velocity, keyswitch, or MIDI CC.
+* Multi-layer sample engine with disk streaming and per-layer gain trim.
+* Preset browser with tagging, search, and user folder support.
+* VST3 and standalone Windows builds with shared external MIDI configuration.
+
+## Migration from previous versions
+
+Version 2026.2 drops the 32-bit VST2 build and moves all factory presets to the new tagged preset folder structure under Documents. Projects saved with 2025.x still load, but any preset saved with the old flat folder path is remapped on first open and re-saved in the new layout. Breath controller curves stored in older project files are converted to percentage values automatically.
+
+Before upgrading, back up your preset folder to a separate directory on Windows so the remap step has a clean copy to fall back on. Run the 2026.2 installer, let it finish the preset import prompt, then open one 2025.x project to confirm articulation keyswitches resolve against the new library index.
+
+## FAQ
+
+### Can I run Analog Brass And Winds without a breath controller?
+​
+Yes. Breath control can be driven by MIDI CC, aftertouch, or an expression pedal, and each preset ships with a default curve you can edit in the Performance tab.
+
+### Does the plugin support keyswitches across multiple articulations in one track?
+
+Articulation switching accepts keyswitches, velocity ranges, or a dedicated MIDI CC, so a single track can carry several articulations without extra plugin instances.
+
+### Where are factory presets stored after the 2026.2 update?
+
+Factory presets live in the tagged folder structure under Documents, while user presets keep their own subfolder there and are listed together in the preset browser.
+
+### Can I sync vibrato to my DAW tempo?
+
+The vibrato section includes an LFO sync option that follows host tempo, in addition to free-running rate control per preset.
+
+## Notes
+
+Analog Brass And Winds is a product of Output, and all trademarks and sample content belong to their respective owners. Version numbers and release dates listed here reflect the Windows build.
+
+<!-- m:490f5c27e7 -->
